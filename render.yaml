@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: afterlife-relay
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FLAG
+        value: OWASP{prototype_pollution_burns_the_blackwall}
+      - key: SESSION_SECRET
+        generateValue: true

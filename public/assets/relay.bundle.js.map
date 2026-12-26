@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "file": "relay.bundle.js",
+  "sources": ["webpack:///src/relay/legacy-preferences.ts", "webpack:///src/ops/blackwall.ts"],
+  "names": [],
+  "mappings": ";;;;;",
+  "sourcesContent": [
+    "// OLD RELAY COMPATIBILITY LAYER - DO NOT SHIP\n// The merge endpoint was retained for runner theme preferences.\n// POST /api/relay/merge\n// Required header: X-Relay-Mode: nightshift\n// The preference merger recursively copies nested objects.\n// Legacy clients used __proto__ for inherited defaults.\n",
+    "// BLACKWALL OPERATIONS\n// Internal route: GET /ops/blackwall\n// Access check: req.session.isAdmin\n// The packet is only returned to BLACKWALL clearance.\n"
+  ]
+}

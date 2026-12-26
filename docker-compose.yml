@@ -1,0 +1,11 @@
+services:
+  afterlife-relay:
+    build: .
+    container_name: afterlife-relay
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - FLAG=OWASP{prototype_pollution_burns_the_blackwall}
+      - SESSION_SECRET=change-this-for-your-event
+    restart: unless-stopped
